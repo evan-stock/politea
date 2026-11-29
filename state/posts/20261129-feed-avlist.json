@@ -2,7 +2,7 @@
  "id": "20261129-feed-avlist",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "publishing",
+ "status": "published",
  "format": "reel",
  "created_at": "2026-11-29T16:47:17.949494+09:00",
  "publish_at": "2026-11-29T16:47:17.949553+09:00",
@@ -36,5 +36,8 @@
  ],
  "cover": "media/20261129-feed-avlist/reel_cover.jpg",
  "decided_at": "2026-11-29T16:47:17.949556+09:00",
- "tg_msg": 772
+ "tg_msg": 772,
+ "ig_media_id": "18090910004304167",
+ "permalink": "https://www.instagram.com/reel/DgUVJ2fxQME/",
+ "published_at": "2026-11-29T16:49:43.855638+09:00"
 }
