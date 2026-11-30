@@ -1,0 +1,28 @@
+{
+ "id": "20261130-feed-karina2",
+ "slot": "lunch",
+ "slot_label": "점심",
+ "status": "approved",
+ "format": "reel",
+ "created_at": "2026-11-30T11:25:28.615355+09:00",
+ "publish_at": "2026-11-30T11:25:28.615410+09:00",
+ "topic": "[더피드 숏츠형 릴스, 원본 소리] 카리나 팬미팅 산타 의상 첫날 vs 둘째 날 비교",
+ "category": "연예",
+ "core": "원마이크 매거진 1ma2c 2분할 영상 위쪽만 잘라 사용, 14초, TTS 없음",
+ "risk": "의상이 바뀐 이유(화제성 부담)는 확인 안 돼 쓰지 않음",
+ "sources": [
+  {
+   "publisher": "인스타 @1ma2c (원마이크 매거진)",
+   "date": "2026.11.29"
+  }
+ ],
+ "caption_full": "하룻밤 새 의상이 달라진 산타 카리나 🎅\n\n에스파 데뷔 6주년 팬미팅, 11월 28일 첫날은 루돌프 머리띠에 오프숄더 산타 드레스.\n29일 둘째 날은 산타 모자에 앞머리, 초커까지 더한 모습으로 무대에 올랐습니다.\n\n여러분은 첫날 vs 둘째 날, 어느 쪽이 더 좋나요? 👇\n\n영상 출처: 원마이크 매거진(@1ma2c)\n\n#카리나 #에스파 #aespa #KARINA #산타카리나\n\n출처: 인스타 @1ma2c (원마이크 매거진) 2026.11.29\n\n#카리나 #에스파 #aespa #KARINA #산타카리나",
+ "credits": [],
+ "manual": true,
+ "files": [
+  "media/20261130-feed-karina2/reel.mp4"
+ ],
+ "cover": "media/20261130-feed-karina2/reel_cover.jpg",
+ "decided_at": "2026-11-30T11:25:28.615412+09:00",
+ "tg_msg": 777
+}
