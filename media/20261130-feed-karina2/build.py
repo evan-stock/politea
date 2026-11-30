@@ -50,13 +50,13 @@ def build():
     ov = os.path.join(tmp, 'ov.png'); sr.overlay(TITLE, ov); src_png(os.path.join(tmp, 'src.png'))
     for i, (_, _, t) in enumerate(SUBS):
         sub_png(t, os.path.join(tmp, f's{i}.png'))
-    ins = ['-i', ov, '-i', os.path.join(tmp, 'src.png')] + sum([['-i', os.path.join(tmp, f's{i}.png')] for i in range(len(SUBS))], [])
+    ins = ['-i', ov] + sum([['-i', os.path.join(tmp, f's{i}.png')] for i in range(len(SUBS))], [])
     fc = (f'color=c=0x08080a:s={W}x{H}:r=30[bg];'
           f'[0:v]crop={W}:{VH}:0:0,setsar=1[v];'
-          f'[bg][v]overlay=0:{sr.BAND}:shortest=1[a1];[a1][1:v]overlay=0:0[a2];[a2][2:v]overlay=0:0[b0]')
+          f'[bg][v]overlay=0:{sr.BAND}:shortest=1[a1];[a1][1:v]overlay=0:0[b0]')  # 출처 표시는 화면에 넣지 않고 캡션에만(2026-11-30 사용자)
     last = 'b0'
     for i, (s, e, _) in enumerate(SUBS):
-        fc += f";[{last}][{i + 3}:v]overlay=0:0:enable='gte(t,{s:.2f})*lt(t,{e:.2f})'[c{i}]"
+        fc += f";[{last}][{i + 2}:v]overlay=0:0:enable='gte(t,{s:.2f})*lt(t,{e:.2f})'[c{i}]"
         last = f'c{i}'
     fc += f';[{last}]format=yuv420p[o];[0:a]loudnorm=I=-14:TP=-1.5:LRA=11[au]'
     out = os.path.join(HERE, 'reel.mp4')
