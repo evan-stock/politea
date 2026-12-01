@@ -2,7 +2,7 @@
  "id": "20261201-feed-excel",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "format": "reel",
  "created_at": "2026-12-01T14:44:09.878069+09:00",
  "publish_at": "2026-12-01T14:44:09.878124+09:00",
@@ -24,5 +24,8 @@
  ],
  "cover": "media/20261201-feed-excel/reel_cover.jpg",
  "decided_at": "2026-12-01T14:44:09.878126+09:00",
- "tg_msg": 792
+ "tg_msg": 792,
+ "ig_media_id": "17938109022147091",
+ "permalink": "https://www.instagram.com/reel/DgZQqkHhHP_/",
+ "published_at": "2026-12-01T14:46:55.239717+09:00"
 }
