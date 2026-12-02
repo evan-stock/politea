@@ -1,29 +1,29 @@
 {
- "id": "20261202-feed-odumak",
+ "id": "20261202-feed-yamisame",
  "format": "reel",
  "slot": "lunch",
  "mode": "send",
- "topic": "[더피드 밈 릴스, 원본 소리] 일본 해수욕장 인터뷰, 옆 사람 가려버림",
+ "topic": "[더피드 밈 릴스, 원본 소리] 방송 중 서랍 잘못 연 스트리머",
  "category": "밈",
- "core": "X @odumaknim 일본 뉴스 패러디 AI 영상 15초, 자막 3장, TTS 없음",
- "risk": "AI 생성 영상, 비키니 노출(사용자 확인 후 게시)",
- "title": "일본 해수욕장 현장 인터뷰\n옆 사람 가려버림 ㅋㅋ",
+ "core": "X @hrikkr_yamisame 트위치 Novaruu 방송 클립 18초, 띠형, 자막 6장, TTS 없음",
+ "risk": "성인용품 언급(딜○로 한 글자 가림, 화면에 물건 식별 불가), 실존 스트리머",
+ "title": "방송 중 서랍 잘못 연 스트리머\n딜○ 컬렉션 공개 ㅋㅋㅋ",
  "video": {
   "final": true
  },
  "publish_now": true,
- "caption": "일본 해수욕장 현장 리포트, 인터뷰 도중 생긴 일 🏖️\n\n기자 마이크는 오른쪽 분한테만 가 있었는데\n갑자기 앞으로 쓱 나와서 옆 사람을 가려버립니다 ㅋㅋ\n\n이거 질투일까요, 그냥 카메라 욕심일까요? 👇\n\n영상 출처: X @odumaknim\n※ 일본 뉴스 화면을 흉내 낸 AI 생성 영상\n\n#밈 #해수욕장 #현장리포트 #AI영상 #웃긴영상",
+ "caption": "생방송 중에 서랍 하나 잘못 열었다가 전 세계에 공개된 것 😳\n\n고양이 얘기하면서 뭐 꺼내려고 서랍을 열었는데\n안에 딜○가 한가득… \"아냐 아냐, 문 잘못 열었어\" ㅋㅋ\n\n여러분이 이 스트리머였다면 어떻게 수습하나요? 👇\n\n영상 출처: 트위치 Novaruu / X @hrikkr_yamisame\n\n#밈 #트위치 #스트리머 #방송사고 #웃긴영상",
  "sources": [
   {
-   "publisher": "X @odumaknim",
+   "publisher": "X @hrikkr_yamisame",
    "date": "2026.12.02"
   }
  ],
  "hashtags": [
   "밈",
-  "해수욕장",
-  "현장리포트",
-  "AI영상",
+  "트위치",
+  "스트리머",
+  "방송사고",
   "웃긴영상"
  ],
  "photo_credits": [],
