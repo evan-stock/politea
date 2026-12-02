@@ -1,0 +1,28 @@
+{
+ "id": "20261202-feed-odumak",
+ "slot": "lunch",
+ "slot_label": "점심",
+ "status": "approved",
+ "format": "reel",
+ "created_at": "2026-12-02T21:18:37.323640+09:00",
+ "publish_at": "2026-12-02T21:18:37.323731+09:00",
+ "topic": "[더피드 밈 릴스, 원본 소리] 일본 해수욕장 인터뷰, 옆 사람 가려버림",
+ "category": "밈",
+ "core": "X @odumaknim 일본 뉴스 패러디 AI 영상 15초, 자막 3장, TTS 없음",
+ "risk": "AI 생성 영상, 비키니 노출(사용자 확인 후 게시)",
+ "sources": [
+  {
+   "publisher": "X @odumaknim",
+   "date": "2026.12.02"
+  }
+ ],
+ "caption_full": "일본 해수욕장 현장 리포트, 인터뷰 도중 생긴 일 🏖️\n\n기자 마이크는 오른쪽 분한테만 가 있었는데\n갑자기 앞으로 쓱 나와서 옆 사람을 가려버립니다 ㅋㅋ\n\n이거 질투일까요, 그냥 카메라 욕심일까요? 👇\n\n영상 출처: X @odumaknim\n※ 일본 뉴스 화면을 흉내 낸 AI 생성 영상\n\n#밈 #해수욕장 #현장리포트 #AI영상 #웃긴영상\n\n출처: X @odumaknim 2026.12.02\n\n#밈 #해수욕장 #현장리포트 #AI영상 #웃긴영상",
+ "credits": [],
+ "manual": true,
+ "files": [
+  "media/20261202-feed-odumak/reel.mp4"
+ ],
+ "cover": "media/20261202-feed-odumak/reel_cover.jpg",
+ "decided_at": "2026-12-02T21:18:37.323735+09:00",
+ "tg_msg": 801
+}
