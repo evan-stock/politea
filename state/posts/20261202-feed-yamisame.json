@@ -1,0 +1,28 @@
+{
+ "id": "20261202-feed-yamisame",
+ "slot": "lunch",
+ "slot_label": "점심",
+ "status": "approved",
+ "format": "reel",
+ "created_at": "2026-12-02T21:41:37.829066+09:00",
+ "publish_at": "2026-12-02T21:41:37.829119+09:00",
+ "topic": "[더피드 밈 릴스, 원본 소리] 방송 중 서랍 잘못 연 스트리머",
+ "category": "밈",
+ "core": "X @hrikkr_yamisame 트위치 Novaruu 방송 클립 18초, 띠형, 자막 6장, TTS 없음",
+ "risk": "성인용품 언급(딜○로 한 글자 가림, 화면에 물건 식별 불가), 실존 스트리머",
+ "sources": [
+  {
+   "publisher": "X @hrikkr_yamisame",
+   "date": "2026.12.02"
+  }
+ ],
+ "caption_full": "생방송 중에 서랍 하나 잘못 열었다가 전 세계에 공개된 것 😳\n\n고양이 얘기하면서 뭐 꺼내려고 서랍을 열었는데\n안에 딜○가 한가득… \"아냐 아냐, 문 잘못 열었어\" ㅋㅋ\n\n여러분이 이 스트리머였다면 어떻게 수습하나요? 👇\n\n영상 출처: 트위치 Novaruu / X @hrikkr_yamisame\n\n#밈 #트위치 #스트리머 #방송사고 #웃긴영상\n\n출처: X @hrikkr_yamisame 2026.12.02\n\n#밈 #트위치 #스트리머 #방송사고 #웃긴영상",
+ "credits": [],
+ "manual": true,
+ "files": [
+  "media/20261202-feed-yamisame/reel.mp4"
+ ],
+ "cover": "media/20261202-feed-yamisame/reel_cover.jpg",
+ "decided_at": "2026-12-02T21:41:37.829121+09:00",
+ "tg_msg": 806
+}
