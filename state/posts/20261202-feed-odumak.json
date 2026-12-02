@@ -2,7 +2,7 @@
  "id": "20261202-feed-odumak",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "format": "reel",
  "created_at": "2026-12-02T21:18:37.323640+09:00",
  "publish_at": "2026-12-02T21:18:37.323731+09:00",
@@ -24,5 +24,8 @@
  ],
  "cover": "media/20261202-feed-odumak/reel_cover.jpg",
  "decided_at": "2026-12-02T21:18:37.323735+09:00",
- "tg_msg": 801
+ "tg_msg": 801,
+ "ig_media_id": "18039632792910948",
+ "permalink": "https://www.instagram.com/reel/DgcijiHhWZb/",
+ "published_at": "2026-12-02T21:20:32.779735+09:00"
 }
