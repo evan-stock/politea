@@ -2,7 +2,7 @@
  "id": "20261202-feed-yamisame",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "format": "reel",
  "created_at": "2026-12-02T21:41:37.829066+09:00",
  "publish_at": "2026-12-02T21:41:37.829119+09:00",
@@ -24,5 +24,8 @@
  ],
  "cover": "media/20261202-feed-yamisame/reel_cover.jpg",
  "decided_at": "2026-12-02T21:41:37.829121+09:00",
- "tg_msg": 806
+ "tg_msg": 806,
+ "ig_media_id": "17999418231048094",
+ "permalink": "https://www.instagram.com/reel/DgclN8OhQU5/",
+ "published_at": "2026-12-02T21:43:52.890065+09:00"
 }
