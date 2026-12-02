@@ -2,7 +2,7 @@
  "id": "20261203-feed-uro",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "created_at": "2026-12-03T01:15:53.456221+09:00",
  "publish_at": "2026-12-03T01:15:53.456263+09:00",
  "topic": "[더피드 캐러셀] 비뇨기과 원장이 직접 밝힌 이혼 이유",
@@ -32,5 +32,8 @@
   "media/20261203-feed-uro/08.jpg",
   "media/20261203-feed-uro/09.jpg"
  ],
- "tg_msg": 818
+ "tg_msg": 818,
+ "ig_media_id": "18136174514499373",
+ "permalink": "https://www.instagram.com/p/Dgc9zMklhEd/",
+ "published_at": "2026-12-03T01:18:51.251311+09:00"
 }
