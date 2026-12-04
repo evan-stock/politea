@@ -2,7 +2,7 @@
  "id": "20261205-feed-chinadance",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "format": "reel",
  "created_at": "2026-12-05T08:41:57.777065+09:00",
  "publish_at": "2026-12-05T08:41:57.777119+09:00",
@@ -30,5 +30,8 @@
  ],
  "cover": "media/20261205-feed-chinadance/reel_cover.jpg",
  "decided_at": "2026-12-05T08:41:57.777121+09:00",
- "tg_msg": 837
+ "tg_msg": 837,
+ "ig_media_id": "18118055492149894",
+ "permalink": "https://www.instagram.com/reel/Dgi6Y8gh9UA/",
+ "published_at": "2026-12-05T08:44:18.032706+09:00"
 }
