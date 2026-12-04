@@ -15,7 +15,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 W, H = 1080, 1920
 SRC = os.path.join(HERE, 'video', 'v1.mp4')
-TITLE = ["밥 먹다가 갑자기 시작된", "[중국 식당 직원 댄스] ㄷㄷ"]
+TITLE = ["자본주의 국가보다 더", "[자본주의스러운 공산국가] ㅋㅋ"]   # 2026-12-05 사용자 제목
 VH = H - sr.BAND                      # 1480
 TOP, BOT = 160, 2296                  # 휴대폰 상태바·재생버튼 제외한 원본 영역
 SH = round((BOT - TOP) * W / 1180)    # 너비 1080에 맞춘 높이(1955)
@@ -31,6 +31,7 @@ SUBS = [
     (18.4, 99, "인사하고\n[쿨하게 퇴장] ㅋㅋ"),
 ]
 SUB_Y = 1600
+TSIZE = 78                             # 둘째 줄이 길어 조금 줄임
 SFX = []                               # 원본 음악이 핵심이라 효과음 없음
 
 
@@ -48,7 +49,7 @@ def sub_png(text, path):
 
 def build():
     tmp = tempfile.mkdtemp()
-    ov = os.path.join(tmp, 'ov.png'); sr.overlay(TITLE, ov)
+    ov = os.path.join(tmp, 'ov.png'); sr.overlay(TITLE, ov, size=TSIZE)
     for i, (_, _, t) in enumerate(SUBS):
         sub_png(t, os.path.join(tmp, f's{i}.png'))
     fc = (f"[0:v]trim=0:{DUR},crop=1180:{BOT - TOP}:0:{TOP},scale={W}:{SH}:flags=lanczos,"
