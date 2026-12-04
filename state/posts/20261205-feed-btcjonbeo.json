@@ -1,0 +1,34 @@
+{
+ "id": "20261205-feed-btcjonbeo",
+ "slot": "lunch",
+ "slot_label": "점심",
+ "status": "approved",
+ "format": "reel",
+ "created_at": "2026-12-05T00:57:15.870709+09:00",
+ "publish_at": "2026-12-05T00:57:15.870768+09:00",
+ "topic": "[더피드 밈 릴스, 원본 소리] 비트코인 하루 -13% 폭락한 날 마이클 세일러 상태",
+ "category": "밈",
+ "core": "X @cyp4er AI 밈 영상 14초, 띠형, 자막 3장, TTS 없음. 사실: Euronews 2026-12-03 NSA 경고 후 BTC 24시간 -12%",
+ "risk": "실존 인물(마이클 세일러) AI 밈 영상(캡션 표시), 표백제 통을 입에 대는 장면",
+ "sources": [
+  {
+   "publisher": "X @cyp4er",
+   "url": "https://x.com/cyp4er/status/2128730097922548146",
+   "date": "2026.12.04"
+  },
+  {
+   "publisher": "Euronews",
+   "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
+   "date": "2026.12.03"
+  }
+ ],
+ "caption_full": "비트코인 하루 만에 -13%… 마이클 세일러 지금 상태 ㅋㅋ\n\n미국 NSA가 \"AI 발견이 일부 암호 체계에 심각한 위협\"이라고 경고하자 비트코인이 5만 달러 초반까지 떨어졌어요. 고점 대비 약 -59%.\n(이후 백악관·CISA는 \"당장 광범위한 위협은 아니다\"라고 진화)\n\n여러분 코인 계좌는 지금 안녕하신가요? 👇\n\n영상 출처: X @cyp4er (AI로 만든 밈 영상) / 참고: Euronews\n\n#비트코인 #코인 #밈 #마이클세일러 #웃긴영상\n\n출처: X @cyp4er 2026.12.04, Euronews 2026.12.03\n\n#비트코인 #코인 #밈 #마이클세일러 #웃긴영상",
+ "credits": [],
+ "manual": true,
+ "files": [
+  "media/20261205-feed-btcjonbeo/reel.mp4"
+ ],
+ "cover": "media/20261205-feed-btcjonbeo/reel_cover.jpg",
+ "decided_at": "2026-12-05T00:57:15.870772+09:00",
+ "tg_msg": 823
+}
