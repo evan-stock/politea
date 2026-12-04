@@ -1,0 +1,29 @@
+{
+ "id": "20261204-feed-cosdot",
+ "slot": "lunch",
+ "slot_label": "점심",
+ "status": "approved",
+ "format": "reel",
+ "created_at": "2026-12-05T01:03:34.402310+09:00",
+ "publish_at": "2026-12-05T01:03:34.402371+09:00",
+ "topic": "[더피드 릴스, 원본 소리] 인터뷰 중 난입한 남성에 기자부터 감싼 토르",
+ "category": "연예",
+ "core": "X @cosdotmedia 10 News 영상 31초 편집, 띠형, 한글 자막, TTS 없음",
+ "risk": "난입 남성 신원은 현지 매체 보도로만 언급",
+ "sources": [
+  {
+   "publisher": "10 News Queensland (X @cosdotmedia)",
+   "url": "https://x.com/cosdotmedia/status/2128796856935391470",
+   "date": "2026.12.04"
+  }
+ ],
+ "caption_full": "인터뷰 도중 펜스 넘어 달려든 남성… 토르는 기자부터 감쌌다 ⚡\n\n12월 4일 호주 골드코스트 '어벤져스: 둠스데이' 행사에서 10 News 앤절라 비숍 기자와 인터뷰하던 크리스 헴스워스.\n갑자기 한 남성이 펜스를 넘어 두 사람에게 몸을 날렸고, 경호원과 다른 기자가 바로 제압했습니다.\n헴스워스는 기자를 감싸며 괜찮냐고 물었고, \"안아주러 오는 줄 알았다\"며 웃어넘겼어요.\n현지 매체는 이 남성이 작년 '위키드' 시사회에서 아리아나 그란데에게 달려들었던 인물이라고 보도했습니다.\n\n현실 토르 대처, 몇 점 주실래요? 👇\n\n영상 출처: 10 News Queensland (via X @cosdotmedia) · 참고: Parade, LADbible\n\n#크리스헴스워스 #토르 #어벤져스둠스데이 #ChrisHemsworth #마블\n\n출처: 10 News Queensland (X @cosdotmedia) 2026.12.04\n\n#크리스헴스워스 #토르 #어벤져스둠스데이 #ChrisHemsworth #마블",
+ "credits": [],
+ "manual": true,
+ "files": [
+  "media/20261204-feed-cosdot/reel.mp4"
+ ],
+ "cover": "media/20261204-feed-cosdot/reel_cover.jpg",
+ "decided_at": "2026-12-05T01:03:34.402374+09:00",
+ "tg_msg": 828
+}
