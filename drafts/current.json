@@ -1,29 +1,32 @@
 {
- "id": "20261203-feed-uro",
- "format": "carousel",
- "final": true,
+ "id": "20261204-feed-cosdot",
+ "format": "reel",
  "slot": "lunch",
  "mode": "send",
- "topic": "[더피드 캐러셀] 비뇨기과 원장이 직접 밝힌 이혼 이유",
- "category": "이슈",
- "core": "유튜브 '병원장 엄재두' 영상 캡처 9장(오늘의쓸모 20261202-uro 장을 더피드 로고·빨강 강조·표지로 바꿈)",
- "risk": "성적 표현(본인 발언 인용), 표지 결혼사진 AI 생성(캡션 표시)",
- "caption": "비뇨기과 원장이 직접 밝힌 이혼 이유 😳\n\n원룸에서 시작했는데 돈이 생기니까 서로 \"자기 돈\"이라며 싸움이 났고,\n두 번째 이유는 \"밥도 청소도 빨래도 안 해줘서\"라는데…\n그 이유를 본인이 짐작한 게 더 충격 ㅋㅋ (본인도 \"이건 내 추정\"이라고 함)\n\n결론은 \"진짜 사랑은 속궁합\"이라는 원장님.\n돈 vs 속궁합, 결혼에 더 중요한 건? 👇\n\n※ 표지 오른쪽 결혼 사진은 AI 생성 이미지",
+ "topic": "[더피드 릴스, 원본 소리] 인터뷰 중 난입한 남성에 기자부터 감싼 토르",
+ "category": "연예",
+ "core": "X @cosdotmedia 10 News 영상 31초 편집, 띠형, 한글 자막, TTS 없음",
+ "risk": "난입 남성 신원은 현지 매체 보도로만 언급",
+ "title": "인터뷰 중 난입한 남성에\n기자부터 감싼 토르 ㄷㄷ",
+ "video": {
+  "final": true
+ },
+ "publish_now": true,
+ "caption": "인터뷰 도중 펜스 넘어 달려든 남성… 토르는 기자부터 감쌌다 ⚡\n\n12월 4일 호주 골드코스트 '어벤져스: 둠스데이' 행사에서 10 News 앤절라 비숍 기자와 인터뷰하던 크리스 헴스워스.\n갑자기 한 남성이 펜스를 넘어 두 사람에게 몸을 날렸고, 경호원과 다른 기자가 바로 제압했습니다.\n헴스워스는 기자를 감싸며 괜찮냐고 물었고, \"안아주러 오는 줄 알았다\"며 웃어넘겼어요.\n현지 매체는 이 남성이 작년 '위키드' 시사회에서 아리아나 그란데에게 달려들었던 인물이라고 보도했습니다.\n\n현실 토르 대처, 몇 점 주실래요? 👇\n\n영상 출처: 10 News Queensland (via X @cosdotmedia) · 참고: Parade, LADbible\n\n#크리스헴스워스 #토르 #어벤져스둠스데이 #ChrisHemsworth #마블",
  "sources": [
   {
-   "publisher": "유튜브 '병원장 엄재두'",
-   "url": "https://www.youtube.com/watch?v=s9UcWRj8XBw",
-   "date": "2026.11.09"
+   "publisher": "10 News Queensland (X @cosdotmedia)",
+   "url": "https://x.com/cosdotmedia/status/2128796856935391470",
+   "date": "2026.12.04"
   }
  ],
  "hashtags": [
-  "이혼",
-  "결혼",
-  "부부",
-  "속궁합",
-  "비뇨기과"
+  "크리스헴스워스",
+  "토르",
+  "어벤져스둠스데이",
+  "ChrisHemsworth",
+  "마블"
  ],
  "photo_credits": [],
- "publish_now": true,
- "rev": 2
+ "rev": 1
 }
