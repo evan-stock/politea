@@ -1,36 +1,31 @@
 {
- "id": "20261205-feed-btcjonbeo",
+ "id": "20261204-feed-cosdot",
  "format": "reel",
  "slot": "lunch",
  "mode": "send",
- "topic": "[더피드 밈 릴스, 원본 소리] 비트코인 하루 -13% 폭락한 날 마이클 세일러 상태",
- "category": "밈",
- "core": "X @cyp4er AI 밈 영상 14초, 띠형, 자막 3장, TTS 없음. 사실: Euronews 2026-12-03 NSA 경고 후 BTC 24시간 -12%",
- "risk": "실존 인물(마이클 세일러) AI 밈 영상(캡션 표시), 표백제 통을 입에 대는 장면",
- "title": "비트코인 하루 -13% 폭락한 날\n마이클 세일러 상태 ㅋㅋㅋ",
+ "topic": "[더피드 릴스, 원본 소리] 인터뷰 중 난입한 남성에 기자부터 감싼 토르",
+ "category": "연예",
+ "core": "X @cosdotmedia 10 News 영상 31초 편집, 띠형, 한글 자막, TTS 없음",
+ "risk": "난입 남성 신원은 현지 매체 보도로만 언급",
+ "title": "인터뷰 중 난입한 남성에\n기자부터 감싼 토르 ㄷㄷ",
  "video": {
   "final": true
  },
  "publish_now": true,
- "caption": "비트코인 하루 만에 -13%… 마이클 세일러 지금 상태 ㅋㅋ\n\n미국 NSA가 \"AI 발견이 일부 암호 체계에 심각한 위협\"이라고 경고하자 비트코인이 5만 달러 초반까지 떨어졌어요. 고점 대비 약 -59%.\n(이후 백악관·CISA는 \"당장 광범위한 위협은 아니다\"라고 진화)\n\n여러분 코인 계좌는 지금 안녕하신가요? 👇\n\n영상 출처: X @cyp4er (AI로 만든 밈 영상) / 참고: Euronews\n\n#비트코인 #코인 #밈 #마이클세일러 #웃긴영상",
+ "caption": "인터뷰 도중 펜스 넘어 달려든 남성… 토르는 기자부터 감쌌다 ⚡\n\n12월 4일 호주 골드코스트 '어벤져스: 둠스데이' 행사에서 10 News 앤절라 비숍 기자와 인터뷰하던 크리스 헴스워스.\n갑자기 한 남성이 펜스를 넘어 두 사람에게 몸을 날렸고, 경호원과 다른 기자가 바로 제압했습니다.\n헴스워스는 기자를 감싸며 괜찮냐고 물었고, \"안아주러 오는 줄 알았다\"며 웃어넘겼어요.\n현지 매체는 이 남성이 작년 '위키드' 시사회에서 아리아나 그란데에게 달려들었던 인물이라고 보도했습니다.\n\n현실 토르 대처, 몇 점 주실래요? 👇\n\n영상 출처: 10 News Queensland (via X @cosdotmedia) · 참고: Parade, LADbible\n\n#크리스헴스워스 #토르 #어벤져스둠스데이 #ChrisHemsworth #마블",
  "sources": [
   {
-   "publisher": "X @cyp4er",
-   "url": "https://x.com/cyp4er/status/2128730097922548146",
+   "publisher": "10 News Queensland (X @cosdotmedia)",
+   "url": "https://x.com/cosdotmedia/status/2128796856935391470",
    "date": "2026.12.04"
-  },
-  {
-   "publisher": "Euronews",
-   "url": "https://www.euronews.com/2026/12/03/bitcoin-plunges-to-two-year-low-after-nsa-warns-ai-discoveries-threaten-cryptography",
-   "date": "2026.12.03"
   }
  ],
  "hashtags": [
-  "비트코인",
-  "코인",
-  "밈",
-  "마이클세일러",
-  "웃긴영상"
+  "크리스헴스워스",
+  "토르",
+  "어벤져스둠스데이",
+  "ChrisHemsworth",
+  "마블"
  ],
  "photo_credits": [],
  "rev": 1
