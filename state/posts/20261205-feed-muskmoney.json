@@ -2,7 +2,7 @@
  "id": "20261205-feed-muskmoney",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "format": "reel",
  "created_at": "2026-12-06T00:41:45.869135+09:00",
  "publish_at": "2026-12-06T00:41:45.869189+09:00",
@@ -25,5 +25,8 @@
  ],
  "cover": "media/20261205-feed-muskmoney/reel_cover.jpg",
  "decided_at": "2026-12-06T00:41:45.869192+09:00",
- "tg_msg": 842
+ "tg_msg": 842,
+ "ig_media_id": "18421422127080403",
+ "permalink": "https://www.instagram.com/reel/DgkoQO8KI8D/",
+ "published_at": "2026-12-06T00:44:36.759118+09:00"
 }
