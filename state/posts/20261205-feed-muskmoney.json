@@ -1,0 +1,29 @@
+{
+ "id": "20261205-feed-muskmoney",
+ "slot": "lunch",
+ "slot_label": "점심",
+ "status": "approved",
+ "format": "reel",
+ "created_at": "2026-12-06T00:41:45.869135+09:00",
+ "publish_at": "2026-12-06T00:41:45.869189+09:00",
+ "topic": "[더피드 릴스, 원본 소리] 머스크 \"10년 뒤엔 돈이 의미 없어진다\" (테슬라 2026 주주총회)",
+ "category": "경제",
+ "core": "테슬라 공식 유튜브 주총 중계 1:17~1:20 구간 32.5초 편집, 띠형, 한글 자막, TTS 없음",
+ "risk": "발언 번역은 받아쓰기(a1.srt) 기준 의역",
+ "sources": [
+  {
+   "publisher": "Tesla 유튜브(2026 Annual Shareholder Meeting)",
+   "url": "https://www.youtube.com/watch?v=HuN0vGI3xok",
+   "date": "2026.12.03"
+  }
+ ],
+ "caption_full": "머스크 \"10년 뒤엔 지금 같은 돈, 아마 의미 없을 것\" 🤔\n\n12월 3일(현지시간) 테슬라 2026 연례 주주총회 질의응답.\n\"돈이 의미 없어지는 세상이면 테슬라 주식은 어떻게 되냐\"는 주주 질문에 머스크는\n\"10년 뒤 지금 같은 의미의 화폐가 의미 있을지 모르겠다, 아마 없을 것\"이라고 답했어요.\n경제가 지금의 1,000배로 커지면 초지능 AI가 달러를 쓰기엔 너무 거추장스러울 거라면서요.\n\n그런데 마지막 한마디는 결국 \"그러니까 테슬라 주식은 가치가 엄청날 것\" ㅋㅋ\n\n돈이 의미 없어지는데 주식 가치는 엄청나다… 여러분은 납득되시나요? 👇\n\n영상 출처: 테슬라 2026 연례 주주총회 공식 중계(Tesla 유튜브)\n\n#일론머스크 #테슬라 #테슬라주주총회 #미국주식 #AI\n\n출처: Tesla 유튜브(2026 Annual Shareholder Meeting) 2026.12.03\n\n#일론머스크 #테슬라 #테슬라주주총회 #미국주식 #AI",
+ "credits": [],
+ "manual": true,
+ "files": [
+  "media/20261205-feed-muskmoney/reel.mp4"
+ ],
+ "cover": "media/20261205-feed-muskmoney/reel_cover.jpg",
+ "decided_at": "2026-12-06T00:41:45.869192+09:00",
+ "tg_msg": 842
+}
