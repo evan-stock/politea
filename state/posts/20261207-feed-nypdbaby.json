@@ -2,7 +2,7 @@
  "id": "20261207-feed-nypdbaby",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "format": "reel",
  "created_at": "2026-12-07T01:45:37.375474+09:00",
  "publish_at": "2026-12-07T01:45:37.375558+09:00",
@@ -30,5 +30,8 @@
  ],
  "cover": "media/20261207-feed-nypdbaby/reel_cover.jpg",
  "decided_at": "2026-12-07T01:45:37.375562+09:00",
- "tg_msg": 851
+ "tg_msg": 851,
+ "ig_media_id": "18065354960534564",
+ "permalink": "https://www.instagram.com/reel/DgnUcTaJvYZ/",
+ "published_at": "2026-12-07T01:49:07.210959+09:00"
 }
