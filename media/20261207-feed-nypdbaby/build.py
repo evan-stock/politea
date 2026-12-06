@@ -17,13 +17,16 @@ from PIL import Image, ImageDraw, ImageFont
 W, H = 1080, 1920
 SRC = os.path.join(HERE, 'video', 'v1.mp4')
 TITLE = ['의식 잃은 아기 앞에서', '[뉴욕 경찰이 한 행동]']
-MUTTER = '끝에 우리가 할 수 있는 방법도 정리했어요'
 VH = H - sr.BAND
 S0, S1 = 14.4, 40.2          # 원본 사용 구간
 VD = round(S1 - S0, 2)
 CARD = 5.5                   # 그래픽 한 장 길이
 DUR = round(VD + CARD * 2, 2)
 o = lambda t: round(t - S0, 2)
+# (원본 시작, 끝, 아기·처치 위치 = 원본 가로 비율) — 0.5초 간격 프레임으로 확인
+TRACK = [(14.4, 14.9, 0.40), (14.9, 18.0, 0.25), (18.0, 18.9, 0.20), (18.9, 21.0, 0.15), (21.0, 22.4, 0.30),
+         (22.4, 24.0, 0.20), (24.0, 25.0, 0.25), (25.0, 27.5, 0.30), (27.5, 30.3, 0.25), (30.3, 32.0, 0.32),
+         (32.0, 34.3, 0.45), (34.3, 40.2, 0.30)]
 
 # (시작, 끝, 한국어, 원문) — 원문 없으면 상황 라벨
 SUBS = [
@@ -56,10 +59,9 @@ def overlay(path):
     ov = Image.new('RGBA', (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     d.rectangle((0, 0, W, sr.BAND), fill=(8, 8, 10, 255))
     f = ImageFont.truetype(fl.F, 84)
-    for t, y in zip(TITLE, [255, 355]):
+    for t, y in zip(TITLE, [300, 400]):
         sr.italic_line(ov, t, y, f)
     d = ImageDraw.Draw(ov); fl.W = W
-    fl.line(d, MUTTER, 420, ImageFont.truetype(fl.FM, 38), fg=(235, 235, 235))
     for y in range(1640, H):
         d.line([(0, y), (W, y)], fill=(0, 0, 0, int(150 * ((y - 1640) / (H - 1640)) ** 1.2)))
     fl.stacked_logo(d, W / 2, 1715, feed=50, center=True)
@@ -110,21 +112,23 @@ def build():
     ov = os.path.join(tmp, 'ov.png'); overlay(ov)
     for i, (_, _, ko, en) in enumerate(SUBS):
         sub_png(ko, en, os.path.join(tmp, f's{i}.png'))
-    # 1) 원본 구간: 높이 1480에 맞춰 키우고 가운데 자름
+    # 1) 원본 구간: 높이 1480에 맞춰 키우고, 아기·처치 손이 화면에 들어오게 구간마다 가로 위치를 따라감(12/07 사용자: 처치 장면이 잘려 보임)
     sw = round(1280 * VH / 720)
-    p0 = os.path.join(tmp, 'p0.mov')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{S0}', '-i', SRC, '-t', f'{VD}',
-                    '-vf', f'scale={sw}:{VH}:flags=lanczos,crop={W}:{VH}:{int((sw - W) * 0.45)}:0,setsar=1,fps=30',
-                    '-af', 'aresample=48000,afade=t=out:st=' + f'{VD - 0.4:.2f}' + ':d=0.4',
-                    '-c:v', 'libx264', '-preset', 'fast', '-crf', '15', '-c:a', 'pcm_s16le', '-ar', '48000', '-ac', '2', p0], check=True)
-    parts = [p0]
-    # 2) 그래픽 카드(무음) — 펀치 인(1.06→1.0, 0.25초)
+    parts = []
+    for i, (a, b, c) in enumerate(TRACK):
+        x = max(0, min(sw - W, int(c * sw - W / 2)))
+        p = os.path.join(tmp, f'p{i}.mov'); parts.append(p)
+        af = 'aresample=48000' + (f',afade=t=out:st={b - a - 0.4:.2f}:d=0.4' if b == S1 else '')
+        subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{a}', '-i', SRC, '-t', f'{b - a:.2f}',
+                        '-vf', f'scale={sw}:{VH}:flags=lanczos,crop={W}:{VH}:{x}:0,setsar=1,fps=30', '-af', af,
+                        '-c:v', 'libx264', '-preset', 'fast', '-crf', '15', '-c:a', 'pcm_s16le', '-ar', '48000', '-ac', '2', p], check=True)
+    # 2) 그래픽 카드(무음) — 움직임 없이 컷으로만 넘김(12/07 사용자)
     for i, (hd, tg, st, wn) in enumerate(CARDS):
         png = os.path.join(tmp, f'c{i}.png'); card_png(hd, tg, st, wn, png)
         p = os.path.join(tmp, f'card{i}.mov'); parts.append(p)
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-framerate', '30', '-t', f'{CARD}', '-i', png,
                         '-f', 'lavfi', '-t', f'{CARD}', '-i', 'anullsrc=r=48000:cl=stereo',
-                        '-vf', f"scale=w='{W}*(1+0.06*max(0,1-t/0.25))':h=-2:eval=frame,crop={W}:{VH},setsar=1,fps=30",
+                        '-vf', 'setsar=1,fps=30',
                         '-c:v', 'libx264', '-preset', 'fast', '-crf', '15', '-c:a', 'pcm_s16le', '-shortest', p], check=True)
     lst = os.path.join(tmp, 'list.txt'); open(lst, 'w').write(''.join(f"file '{p}'\n" for p in parts))
     joined = os.path.join(tmp, 'joined.mov')
