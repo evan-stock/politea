@@ -27,7 +27,7 @@ def build():
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', SRC, '-i', ov, '-filter_complex', fc, '-map', '[o]', '-map', '[au]',
                     '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-c:v', 'libx264', '-crf', '17', '-preset', 'veryfast',
                     '-movflags', '+faststart', out], check=True)
-    ct = float(os.environ.get('COVER', 9.5))
+    ct = float(os.environ.get('COVER', 6.5))
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(ct), '-i', out, '-frames:v', '1', '-q:v', '2',
                     os.path.join(HERE, 'reel_cover.jpg')], check=True)
     return out
