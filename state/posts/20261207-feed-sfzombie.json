@@ -2,7 +2,7 @@
  "id": "20261207-feed-sfzombie",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "format": "reel",
  "created_at": "2026-12-07T02:00:57.884895+09:00",
  "publish_at": "2026-12-07T02:00:57.884989+09:00",
@@ -30,5 +30,8 @@
  ],
  "cover": "media/20261207-feed-sfzombie/reel_cover.jpg",
  "decided_at": "2026-12-07T02:00:57.884992+09:00",
- "tg_msg": 856
+ "tg_msg": 856,
+ "ig_media_id": "17915747127592519",
+ "permalink": "https://www.instagram.com/reel/DgnWLfATeL-/",
+ "published_at": "2026-12-07T02:04:35.837627+09:00"
 }
