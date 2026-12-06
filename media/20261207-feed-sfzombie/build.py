@@ -16,7 +16,7 @@ from PIL import Image, ImageDraw, ImageFont
 W, H = 1080, 1920
 SRC = os.path.join(HERE, 'video', 'v1.mp4')
 TITLE = ["미국 각지 중독자들이", "[샌프란시스코로 몰려드는 이유]"]
-MUTTER = "이유는 본인 입으로 직접 말합니다"
+# 2026-12-07 사용자: 제목 아래 혼잣말 줄 빼기(앞으로도)
 TSIZE = 76
 CROP_H = 1140                     # 원작자 로고(1160~) 위까지만
 VY = sr.BAND                      # 영상 위치(440~1580)
@@ -53,17 +53,6 @@ KR_Y, EN_Y = 1470, 1528
 
 def title_png(path):
     sr.overlay(TITLE, path, size=TSIZE)
-    ov = Image.open(path)
-    d = ImageDraw.Draw(ov)
-    # 제목 위로 조금 올리고 아래에 혼잣말 한 줄: 기본 overlay를 다시 그림
-    d.rectangle((0, 0, W, sr.BAND), fill=(8, 8, 10, 255))
-    f = ImageFont.truetype(fl.F, TSIZE)
-    sr.italic_line(ov, TITLE[0], 250, f)
-    sr.italic_line(ov, TITLE[1], 345, f)
-    d = ImageDraw.Draw(ov)
-    fm = ImageFont.truetype(fl.FM, 36); fl.W = W
-    fl.line(d, MUTTER, 412, fm, fg=(225, 225, 225))
-    ov.save(path)
 
 
 def sub_png(kr, en, path):
