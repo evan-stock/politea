@@ -4,6 +4,7 @@
   - HOT이슈가 넣은 것 전부 제외: 위 제목 띠, 영상 위 노란 자막·워터마크(화면을 잘라 냄, 흐림 없음), 2.2~5.5초 HOT이슈 내레이션,
     31.4초 뒤 HOT이슈 해설·기사 캡처 구간.
   - 우리 제목·대사 자막·문제 라벨·정답 표시, 끝에 사실 확인 카드(직접 제작, 기사 기준) 추가.
+끝 정리 카드엔 BGM(curious_kitten, 12/09 사용자: 카드에 소리가 없음).
 사실: 주간경향 2026-12-04, 위키트리(더팩트 인용) 2026-12-04. 정치 평가 없이 방송 발언과 준비단 해명만 나란히.
 """
 import os, sys, subprocess, tempfile
@@ -67,6 +68,8 @@ FACTS = [
     ('인사청문요청안', '전문대 졸업 이력 [누락] → 사과'),
     ('인사청문회', '[12월 10일] 국회 행정안전위'),
 ]
+BGM = os.path.join(ROOT, '../cardnews/assets/bgm/worthy/curious_kitten.mp3')  # 유튜브 오디오 보관함, 표기 불필요
+BGM_SS = 11.0
 SRCLINE = '기사: 주간경향, 더팩트(12/4) · 영상: MBC 환상의 짝꿍'
 
 
@@ -152,10 +155,15 @@ def build():
     for j, (t, f, vol) in enumerate(SFX):
         fc += f';[{k0 + j}:a]volume={vol},adelay={int(t * 1000)}|{int(t * 1000)}[x{j}]'
         mix += f'[x{j}]'
-    fc += f';{mix}amix=inputs={len(SFX) + 1}:normalize=0:duration=first[au]'
+    kb = k0 + len(SFX)
+    fc += (f';[{kb}:a]atrim=0:{CARD},asetpts=PTS-STARTPTS,loudnorm=I=-19:TP=-2,afade=t=in:d=0.25,'
+           f'afade=t=out:st={CARD - 0.8}:d=0.8,adelay={int(VD * 1000)}|{int(VD * 1000)}[bg2]')
+    mix += '[bg2]'
+    fc += f';{mix}amix=inputs={len(SFX) + 2}:normalize=0:duration=first[au]'
     lp = ['-loop', '1', '-framerate', '30', '-t', f'{DUR}']
     ins = ['-i', joined, *lp, '-i', ov] + sum([[*lp, '-i', os.path.join(tmp, f's{i}.png')] for i in range(len(SUBS))], [])
     ins += sum([['-i', os.path.join(ROOT, 'assets/sfx', f)] for _, f, _ in SFX], [])
+    ins += ['-ss', str(BGM_SS), '-i', BGM]
     out = os.path.join(HERE, 'reel.mp4')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', fc, '-map', '[ov]', '-map', '[au]', '-t', f'{DUR:.2f}',
                     '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast',
