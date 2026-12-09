@@ -2,7 +2,7 @@
 원본: 유튜브 쇼츠 @HOT이슈 https://youtube.com/shorts/ogT6AkMyWUg (MBC '환상의 짝꿍' 장면 재가공본) = video/y1.mp4
 '퍼온 콘텐츠' 판정 회피(12/09 계정 추천 제한):
   - HOT이슈가 넣은 것 전부 제외: 위 제목 띠, 영상 위 노란 자막·워터마크(화면을 잘라 냄, 흐림 없음), 2.2~5.5초 HOT이슈 내레이션,
-    31.4초 뒤 HOT이슈 해설·기사 캡처 구간.
+    31.0초 뒤 HOT이슈 해설·기사 캡처 구간.
   - 우리 제목·대사 자막·문제 라벨·정답 표시, 끝에 사실 확인 카드(직접 제작, 기사 기준) 추가.
 끝 정리 카드엔 BGM(curious_kitten, 12/09 사용자: 카드에 소리가 없음).
 사실: 주간경향 2026-12-04, 위키트리(더팩트 인용) 2026-12-04. 정치 평가 없이 방송 발언과 준비단 해명만 나란히.
@@ -22,7 +22,7 @@ TITLE = ["'IQ 163 멘사' 장관 후보자", '[아나운서 시절 덧셈 퀴즈
 CX, CY, CW, CH = 130, 465, 700, 825
 VW, VH = W, round(CH * W / CW)          # 1080 x 1273
 VY = sr.BAND                            # 440 ~ 1713
-CUTS = [(0.0, 2.2), (5.5, 31.4)]        # 원본 사용 구간
+CUTS = [(0.0, 2.2), (5.5, 31.0)]        # 원본 사용 구간
 CARD = 7.0
 VD = round(sum(b - a for a, b in CUTS), 2)
 DUR = round(VD + CARD, 2)
@@ -53,7 +53,7 @@ RAW = [
     (25.0, 28.0, '"71…"', None),
     (28.0, 28.5, '"72인데요"', '정답 72'),
     (28.5, 30.5, '[6 + 91] = ?', None),
-    (30.5, 31.4, '"[101]"', '정답 97'),
+    (30.5, 31.0, '"[101]"', '정답 97'),
 ]
 SUBS = [(o(a), o(b) if b != 2.2 else o(2.2), t, s) for a, b, t, s in RAW]
 SUBS = [(s, e if e > s else VD, t, x) for s, e, t, x in SUBS]
@@ -149,8 +149,10 @@ def build():
         fc += f";[{last}][{i + 2}:v]overlay=0:0:enable='gte(t,{s:.2f})*lt(t,{e:.2f})'[c{i}]"
         last = f'c{i}'
     fc += f';[{last}]format=yuv420p[ov]'
-    k0 = len(SUBS) + 2
-    fc += f';[0:a]loudnorm=I=-14:TP=-1.5:LRA=11,apad=whole_dur={DUR}[m]'
+    k0 = 1  # 오디오는 따로 wav로 먼저 만든다(한 번에 섞으면 26초 뒤 소리가 끊김, 12/09)
+    vfc = fc
+    fc = ''
+    fc += f'[0:a]loudnorm=I=-14:TP=-1.5:LRA=11,apad=whole_dur={DUR}[m]'
     mix = '[m]'
     for j, (t, f, vol) in enumerate(SFX):
         fc += f';[{k0 + j}:a]volume={vol},adelay={int(t * 1000)}|{int(t * 1000)}[x{j}]'
@@ -160,12 +162,16 @@ def build():
            f'afade=t=out:st={CARD - 0.8}:d=0.8,adelay={int(VD * 1000)}|{int(VD * 1000)}[bg2]')
     mix += '[bg2]'
     fc += f';{mix}amix=inputs={len(SFX) + 2}:normalize=0:duration=first[au]'
+    ains = ['-i', joined] + sum([['-i', os.path.join(ROOT, 'assets/sfx', f)] for _, f, _ in SFX], [])
+    ains += ['-ss', str(BGM_SS), '-i', BGM]
+    wav = os.path.join(tmp, 'mix.wav')
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *ains, '-filter_complex', fc, '-map', '[au]', '-t', f'{DUR:.2f}',
+                    '-ar', '48000', '-ac', '2', wav], check=True)
     lp = ['-loop', '1', '-framerate', '30', '-t', f'{DUR}']
     ins = ['-i', joined, *lp, '-i', ov] + sum([[*lp, '-i', os.path.join(tmp, f's{i}.png')] for i in range(len(SUBS))], [])
-    ins += sum([['-i', os.path.join(ROOT, 'assets/sfx', f)] for _, f, _ in SFX], [])
-    ins += ['-ss', str(BGM_SS), '-i', BGM]
+    ins += ['-i', wav]
     out = os.path.join(HERE, 'reel.mp4')
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', fc, '-map', '[ov]', '-map', '[au]', '-t', f'{DUR:.2f}',
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', vfc, '-map', '[ov]', '-map', f'{len(SUBS) + 2}:a', '-t', f'{DUR:.2f}',
                     '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-c:v', 'libx264', '-crf', '18', '-preset', 'veryfast',
                     '-movflags', '+faststart', out], check=True)
     ct = float(os.environ.get('COVER', o(1.6)))
