@@ -2,7 +2,7 @@
  "id": "20261207-feed-lassie",
  "slot": "lunch",
  "slot_label": "점심",
- "status": "publishing",
+ "status": "published",
  "format": "reel",
  "created_at": "2026-12-09T11:58:03.997287+09:00",
  "publish_at": "2026-12-09T11:58:03.997363+09:00",
@@ -30,5 +30,8 @@
  ],
  "cover": "media/20261207-feed-lassie/reel_cover.jpg",
  "decided_at": "2026-12-09T11:58:03.997377+09:00",
- "tg_msg": 861
+ "tg_msg": 861,
+ "ig_media_id": "18083241914734013",
+ "permalink": "https://www.instagram.com/reel/DgtkE1BIoma/",
+ "published_at": "2026-12-09T12:01:25.812577+09:00"
 }
