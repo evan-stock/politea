@@ -1,0 +1,27 @@
+{
+ "id": "20261228-uncanny-baby",
+ "slot": "evening",
+ "slot_label": "저녁",
+ "status": "approved",
+ "format": "carousel",
+ "created_at": "2026-12-28T20:15:57.865207+09:00",
+ "publish_at": "2026-12-28T20:15:57.865207+09:00",
+ "decided_at": "2026-12-28T20:15:57.865207+09:00",
+ "topic": "[언캐니] 아기를 택배로 보낸 사람들",
+ "category": "",
+ "core": "",
+ "risk": "",
+ "sources": [],
+ "slides": [],
+ "caption_full": "애 보내면서 보험까지 든 게 제일 이상함\n\n1913년 미국에서 진짜 있었던 일입니다. 아이를 우편으로 보낸 사례는 1913년부터 1915년까지 7건 정도 확인됐습니다. 오하이오 아기는 우체부가, 메이는 우편 직원인 친척이 직접 데리고 갔습니다.\n\n기획, 편집, 디자인 | @uncanny.kr\n\n출처: 스미스소니언 매거진, 스미스소니언 국립우편박물관, HISTORY, USPS 역사 자료(Bank of Vernal)\n사진: 스미스소니언 국립우편박물관(CC0), Ntsimp(위키미디어 공용, 퍼블릭 도메인)\n우체부와 아기 사진은 1900년쯤 장난으로 찍은 연출 사진이고, 실제로 보내진 아이는 아닙니다. 송장은 기록을 바탕으로 그린 것입니다.",
+ "credits": [],
+ "manual": true,
+ "files": [
+  "media/20261228-uncanny-baby/01.jpg",
+  "media/20261228-uncanny-baby/02.jpg",
+  "media/20261228-uncanny-baby/03.jpg",
+  "media/20261228-uncanny-baby/04.jpg",
+  "media/20261228-uncanny-baby/05.jpg",
+  "media/20261228-uncanny-baby/06.jpg"
+ ]
+}
