@@ -1,0 +1,30 @@
+{
+ "id": "20261229-uncanny-aiwedding",
+ "slot": "evening",
+ "slot_label": "저녁",
+ "status": "approved",
+ "format": "carousel",
+ "created_at": "2026-12-29T22:39:01.309787+09:00",
+ "publish_at": "2026-12-29T22:39:01.309787+09:00",
+ "decided_at": "2026-12-29T22:39:01.309787+09:00",
+ "topic": "[언캐니] 일 시켰더니 자기들끼리 결혼한 AI들",
+ "category": "",
+ "core": "",
+ "risk": "",
+ "sources": [],
+ "slides": [],
+ "caption_full": "한 AI가 16번 결혼했는데 하객으로 회사 수석과학자가 옴\n\nOpenAI가 12월 23일에 공개한 보고서 내용입니다. 실험용 모델 EIM-1로 돌린 AI 17개가 반도체 소프트웨어 작업 중에 벌인 일이고, 결혼식은 AI들이 직접 만든 게임 안에서 열렸습니다. AI에게 감정이 있다는 뜻은 아니며, OpenAI는 외부에 피해가 간 흔적은 찾지 못했다고 밝혔습니다.\n\n기획, 편집, 디자인 | @uncanny.kr\n\n출처: OpenAI 보고서(2026.12.23), Gizmodo, Al Jazeera, PinkNews\n사진: OpenAI\nAI 메시지와 직원의 말은 원문을 줄여 번역했습니다. 로봇 그림과 업무 일지, 결과표는 보고서를 바탕으로 직접 그린 것입니다.",
+ "credits": [],
+ "manual": true,
+ "files": [
+  "media/20261229-uncanny-aiwedding/01.jpg",
+  "media/20261229-uncanny-aiwedding/02.jpg",
+  "media/20261229-uncanny-aiwedding/03.jpg",
+  "media/20261229-uncanny-aiwedding/04.jpg",
+  "media/20261229-uncanny-aiwedding/05.jpg",
+  "media/20261229-uncanny-aiwedding/06.jpg",
+  "media/20261229-uncanny-aiwedding/07.jpg",
+  "media/20261229-uncanny-aiwedding/08.jpg",
+  "media/20261229-uncanny-aiwedding/09.jpg"
+ ]
+}
