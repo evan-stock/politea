@@ -1,0 +1,26 @@
+{
+ "id": "20270101-uncanny-kong",
+ "slot": "evening",
+ "slot_label": "저녁",
+ "status": "approved",
+ "format": "reel",
+ "created_at": "2027-01-01T17:33:59.755663+09:00",
+ "publish_at": "2027-01-01T17:33:59.755663+09:00",
+ "decided_at": "2027-01-01T17:33:59.755663+09:00",
+ "topic": "[언캐니] 폐에서 콩 키운 할아버지.jpg",
+ "category": "",
+ "core": "",
+ "risk": "",
+ "sources": [
+  "https://www.npr.org/transcripts/129148204",
+  "https://www.wbur.org/news/2010/08/12/pea-lung"
+ ],
+ "slides": [],
+ "caption_full": "병문안 선물로 완두콩 통조림 받음\n\n2010년 미국 매사추세츠에서 실제로 있었던 일입니다. 75세 할아버지가 폐에 종양이 생긴 줄 알고 검사를 받았는데, 나온 건 싹이 튼 완두콩이었습니다. 콩이 숨길로 잘못 들어간 것으로 추정됩니다.\n\n기획, 편집 | @uncanny.kr\n\n출처: NPR, WBUR(2010.8)\n몸속 장면은 이해를 돕기 위해 그린 상상도입니다.",
+ "credits": [],
+ "manual": true,
+ "files": [
+  "media/20270101-uncanny-kong/reel.mp4"
+ ],
+ "cover": "media/20270101-uncanny-kong/reel_cover.jpg"
+}
