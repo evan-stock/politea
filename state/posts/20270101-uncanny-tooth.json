@@ -1,0 +1,27 @@
+{
+ "id": "20270101-uncanny-tooth",
+ "slot": "evening",
+ "slot_label": "저녁",
+ "status": "approved",
+ "format": "reel",
+ "created_at": "2027-01-01T20:05:36.723797+09:00",
+ "publish_at": "2027-01-01T20:05:36.723797+09:00",
+ "decided_at": "2027-01-01T20:05:36.723797+09:00",
+ "topic": "[언캐니] 눈에 이빨 심은 남자.jpg",
+ "category": "",
+ "core": "",
+ "risk": "",
+ "sources": [
+  "https://www.livescience.com/health/diagnostic-dilemma-doctors-restore-a-mans-vision-by-removing-his-tooth-and-implanting-it-in-his-eye",
+  "https://www.aol.com/news/tooth-eye-surgery-enables-man-061623569.html",
+  "https://amp.cbc.ca/radio/asithappens/tooth-in-eye-surgery-canada-1.7470626"
+ ],
+ "slides": [],
+ "caption_full": "눈에 송곳니 심고 20년 만에 앞을 봄\n\n캐나다의 브렌트 채프먼은 13살 때 약 부작용으로 시력을 잃었습니다. 각막 이식도 10번 받았지만 오래가지 못했고, 2025년 자기 송곳니에 렌즈를 끼워 오른쪽 눈에 심었습니다. 안경을 끼고 잰 시력은 20/30, 우리 식으로 약 0.7입니다.\n\n이빨을 쓰는 이유는 단단해서 렌즈를 꽉 잡아 주고, 자기 몸이라 거부반응이 적기 때문입니다. 망막과 시신경이 멀쩡한 사람만 받을 수 있는 수술입니다.\n\n기획, 편집 | @uncanny.kr\n\n출처: CNN, CBC, Live Science(2025)\n몸속 장면은 이해를 돕기 위해 그린 상상도입니다.",
+ "credits": [],
+ "manual": true,
+ "files": [
+  "media/20270101-uncanny-tooth/reel.mp4"
+ ],
+ "cover": "media/20270101-uncanny-tooth/reel_cover.jpg"
+}
