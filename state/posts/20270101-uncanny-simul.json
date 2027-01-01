@@ -2,7 +2,7 @@
  "id": "20270101-uncanny-simul",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "approved",
+ "status": "published",
  "format": "carousel",
  "created_at": "2027-01-01T20:55:42.039559+09:00",
  "publish_at": "2027-01-01T20:55:42.039559+09:00",
@@ -25,5 +25,8 @@
   "media/20270101-uncanny-simul/06.jpg",
   "media/20270101-uncanny-simul/07.jpg",
   "media/20270101-uncanny-simul/08.jpg"
- ]
+ ],
+ "ig_media_id": "18109562795648179",
+ "permalink": "https://www.instagram.com/p/Dhpv0X7oA9w/",
+ "published_at": "2027-01-01T20:58:12.225926+09:00"
 }
