@@ -2,7 +2,7 @@
  "id": "20270101-uncanny-kong",
  "slot": "evening",
  "slot_label": "저녁",
- "status": "approved",
+ "status": "published",
  "format": "reel",
  "created_at": "2027-01-01T17:33:59.755663+09:00",
  "publish_at": "2027-01-01T17:33:59.755663+09:00",
@@ -22,5 +22,8 @@
  "files": [
   "media/20270101-uncanny-kong/reel.mp4"
  ],
- "cover": "media/20270101-uncanny-kong/reel_cover.jpg"
+ "cover": "media/20270101-uncanny-kong/reel_cover.jpg",
+ "ig_media_id": "17924827074495855",
+ "permalink": "https://www.instagram.com/reel/DhpYnCAvQQZ/",
+ "published_at": "2027-01-01T17:35:11.004764+09:00"
 }
