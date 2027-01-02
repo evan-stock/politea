@@ -107,11 +107,16 @@ def _publish_checked(cid, caption, since):
     return mid, link
 
 
+MAX_CAROUSEL = 20  # 2027-01-02 인스타 API 시험: 20장은 받아지고 21장은 거부. 전에는 [:10]이라 11장째부터 말없이 잘렸다
+
+
 def publish_carousel(image_urls, caption):
+    if len(image_urls) > MAX_CAROUSEL:  # 말없이 자르지 않고 게시 전에 멈춘다
+        raise RuntimeError(f"캐러셀은 {MAX_CAROUSEL}장까지인데 {len(image_urls)}장이라 게시하지 않음")
     ig = env("IG_USER_ID" + _sfx())
     since = time.time()
     children = []
-    for u in image_urls[:10]:
+    for u in image_urls:
         if u.lower().endswith(".mp4"):
             children.append(_req("POST", f"{ig}/media", media_type="VIDEO", video_url=u, is_carousel_item=True)["id"])
         else:

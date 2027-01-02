@@ -29,8 +29,21 @@ def send_text(text, buttons=None, reply_to=None):
 
 
 def send_album(paths):
+    """텔레그램 앨범은 한 번에 10개까지라 10장씩 나눠 보낸다(전에는 11장째부터 미리보기에서 빠짐)."""
+    paths = list(paths)
+    r = None
+    for k in range(0, len(paths), 10):
+        part = paths[k:k + 10]
+        if len(part) == 1 and k:  # 앨범은 2개 이상이어야 해서 하나 남으면 따로 보낸다
+            r = (send_video if str(part[0]).lower().endswith(".mp4") else send_photo)(part[0])
+        else:
+            r = _send_group(part)
+    return r
+
+
+def _send_group(paths):
     media, files = [], {}
-    for i, p in enumerate(paths[:10]):
+    for i, p in enumerate(paths):
         key = f"f{i}"
         files[key] = open(p, "rb")
         media.append({"type": "video" if str(p).lower().endswith(".mp4") else "photo", "media": f"attach://{key}"})
