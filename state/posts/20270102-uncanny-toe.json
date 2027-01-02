@@ -1,0 +1,29 @@
+{
+ "id": "20270102-uncanny-toe",
+ "slot": "lunch",
+ "slot_label": "점심",
+ "status": "approved",
+ "format": "reel",
+ "created_at": "2027-01-02T10:24:46.688427+09:00",
+ "publish_at": "2027-01-02T10:24:46.688427+09:00",
+ "decided_at": "2027-01-02T10:24:46.688427+09:00",
+ "topic": "[언캐니] 새끼발가락을 찧으면 몸속에서 생기는 일",
+ "category": "",
+ "core": "",
+ "risk": "",
+ "sources": [
+  "Live Science",
+  "NHS",
+  "MedlinePlus",
+  "Healthline",
+  "Neuroscience (Purves, NCBI)"
+ ],
+ "slides": [],
+ "caption_full": "새끼발가락을 찧으면 몸속에서 생기는 일\n\n걷던 힘이 그대로 발가락 하나에 몰립니다. 몸무게의 두세 배쯤 되는 힘이 좁은 곳에 실리는데, 발가락에는 충격을 받아 줄 지방이 얇습니다.\n\n아픔은 두 번 옵니다. 빠른 신경은 1초에 20m쯤 달려서 찌릿한 통증을 0.1초 만에 뇌로 보냅니다. 느린 신경은 1초에 2m도 못 가서, 욱신거리는 통증은 1~2초 뒤에 도착합니다.\n\n그사이 눌렸던 가는 핏줄이 찢어져 피가 새어 나옵니다. 혈소판이 구멍을 막고 실 같은 단백질이 그 위를 묶습니다. 백혈구가 모여들면서 발가락은 붓습니다.\n\n새어 나온 피는 산소가 빠지며 보라색이 되고, 대식세포가 치우는 동안 초록과 노랑으로 바뀝니다. 멍은 보통 2주쯤이면 사라집니다.\n\n발가락이 이상한 각도로 꺾였거나 통증과 부기가 계속되면 병원에서 확인해 보세요.\n\n기획, 편집 | @uncanny.kr\n\n출처: Live Science, NHS, MedlinePlus, Healthline, Neuroscience(Purves, NCBI)\n몸속 장면은 이해를 돕기 위해 그린 상상도이고, 세포 크기와 걸리는 시간은 실제와 다를 수 있습니다.",
+ "credits": [],
+ "manual": true,
+ "files": [
+  "media/20270102-uncanny-toe/reel.mp4"
+ ],
+ "cover": "media/20270102-uncanny-toe/reel_cover.jpg"
+}
