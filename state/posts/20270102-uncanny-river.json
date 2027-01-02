@@ -1,0 +1,28 @@
+{
+ "id": "20270102-uncanny-river",
+ "slot": "lunch",
+ "slot_label": "점심",
+ "status": "approved",
+ "format": "reel",
+ "created_at": "2027-01-02T16:38:05.534759+09:00",
+ "publish_at": "2027-01-02T16:38:05.534759+09:00",
+ "decided_at": "2027-01-02T16:38:05.534759+09:00",
+ "topic": "[언캐니] 빠져서 산 사람이 없다고 전해지는 영국의 강",
+ "category": "",
+ "core": "",
+ "risk": "",
+ "sources": [
+  "Countryfile",
+  "Discover Wildlife",
+  "Yorkshire Live",
+  "Jack A Snacks(유튜브)"
+ ],
+ "slides": [],
+ "caption_full": "빠져서 산 사람이 없다고 전해지는 영국의 강\n\n영국 요크셔의 볼턴 스트리드입니다. 폭 27m쯤 되던 강이 여기서 2m 남짓한 바위틈으로 몰립니다. 한 걸음이면 건널 것 같지만, 좁아 보이는 건 겉뿐입니다.\n\n물살이 양쪽 바위 밑을 깎아 놓아서 물속은 훨씬 넓습니다. 젖은 이끼에 미끄러져 빠지면 센 물살이 아래로 끌고 가고, 떠오르더라도 머리 위가 바위일 수 있습니다. 거품이 많이 섞인 물에서는 몸도 잘 뜨지 않습니다.\n\n깊이는 말이 갈립니다. 한 유튜버가 음파로 쟀을 때는 64m 안팎이 나왔는데, 직접 들어가 본 잠수부들은 4~10m라고 했습니다. 거품에 음파가 튕겨 잘못 나온 값일 수 있지만, 확인된 것은 아닙니다.\n\n\"산 사람이 없다\"는 것도 현지에서 전해지는 말이고 공식 집계는 없습니다. 다만 1998년 신혼부부를 비롯해 실제로 숨진 사람들이 있고, 현장에는 물러서라는 경고판이 있습니다.\n\n기획, 편집 | @uncanny.kr\n\n출처: Countryfile, Discover Wildlife, Yorkshire Live, Jack A Snacks(유튜브)\n커버 사진: The Strid near Bolton Abbey 05, Immanuel Giel, Wikimedia Commons, CC0\n물속 모양과 사람이 떠내려가는 장면은 이해를 돕기 위해 그린 상상도입니다.",
+ "credits": [],
+ "manual": true,
+ "files": [
+  "media/20270102-uncanny-river/reel.mp4"
+ ],
+ "cover": "media/20270102-uncanny-river/reel_cover.jpg"
+}
